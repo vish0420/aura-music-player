@@ -1,0 +1,20 @@
+# Android/Gradle output
+.gradle/
+.gradle-cache/
+.gradle-cache2/
+.build-tools/
+.kotlin/
+app/build/
+build/
+
+# Local Android Studio and machine settings
+.idea/
+*.iml
+local.properties
+
+# Logs and temporary exports
+*.log
+captures/
+externalNativeBuild/
+
+# Keep the installable debug APK at the repository root for easy testing.
